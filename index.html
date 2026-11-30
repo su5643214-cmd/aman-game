@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>HIBA'S GAME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
+    <div class="stat"><span>BEST</span><strong id="best">0</strong></div>
+  </div>
+
+  <div id="start" class="overlay">
+    <div class="card">
+      <div class="logo">
+        <span>HIBA'S</span>
+        <strong>GAME</strong>
+      </div>
+      <p>Run. Jump. Switch lanes.</p>
+      <button id="startButton">START RUN</button>
+      <div class="controls">Arrow keys / WASD / swipe</div>
+    </div>
+  </div>
+
+  <div id="gameOver" class="overlay hidden">
+    <div class="card">
+      <h1>RUN ENDED</h1>
+      <p>Score <strong id="finalScore">0</strong></p>
+      <button id="restartButton">RUN AGAIN</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
